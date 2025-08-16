@@ -5,122 +5,122 @@
 [![ROS](https://img.shields.io/badge/ROS-Noetic-green.svg)](http://wiki.ros.org/noetic)
 [![ROS2](https://img.shields.io/badge/ROS2-Humble-blue.svg)](https://docs.ros.org/en/humble/)
 
-Este repositorio contiene el sistema completo de robótica desarrollado por el Laboratorio de Investigación en Robótica (RRL) para 2025, incluyendo sistemas de visión por computadora, control de robots, navegación autónoma y competencias de robótica.
+This repository contains the complete robotics system developed by the Robotics Research Laboratory (RRL) for 2025, including computer vision systems, robot control, autonomous navigation, and robotics competitions.
 
-## 🎯 Visión General
+## 🎯 Overview
 
-El proyecto RRL-2025 es una plataforma integral que combina:
+The RRL-2025 project is a comprehensive platform that combines:
 
-- **Sistema de Control Robótico**: Control avanzado de motores VESC con brazos robóticos
-- **Visión por Computadora**: Detección de objetos con YOLO y procesamiento de video en tiempo real
-- **Navegación Autónoma**: Sistema SLAM para mapeo y localización
-- **Sistema de Cámaras**: Visor multi-cámara con latencia ultra-baja
-- **Competencias RoboCup**: Implementaciones específicas para competencias de robótica
+- **Robot Control System**: Advanced VESC motor control with robotic arms
+- **Computer Vision**: YOLO object detection and real-time video processing
+- **Autonomous Navigation**: SLAM system for mapping and localization
+- **Camera System**: Multi-camera viewer with ultra-low latency
+- **RoboCup Competitions**: Specific implementations for robotics competitions
 
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 RRL-2025/
-├── 📹 camaras/              # Sistema multi-cámara con latencia ultra-baja
-├── 🏆 robocup/              # Sistemas para competencias RoboCup
-├── 🤖 robocup_ws/           # Workspace ROS para control de robots
-├── 🗺️ ros2_ws/              # Workspace ROS2 para navegación y SLAM
-└── 📄 README.md             # Este archivo
+├── 📹 camaras/              # Multi-camera system with ultra-low latency
+├── 🏆 robocup/              # Systems for RoboCup competitions
+├── 🤖 robocup_ws/           # ROS workspace for robot control
+├── 🗺️ ros2_ws/              # ROS2 workspace for navigation and SLAM
+└── 📄 README.md             # This file
 ```
 
-## 🎯 Componentes Principales
+## 🎯 Main Components
 
-### 📹 Sistema de Cámaras (`camaras/`)
+### 📹 Camera System (`camaras/`)
 
-**Visor multi-cámara robusto con latencia ultra-baja**
+**Robust multi-camera viewer with ultra-low latency**
 
-- ✨ **Streaming RTSP optimizado** con pipeline FFmpeg
-- 🔄 **Rotación persistente** de cámaras (0°, 90°, 180°, 270°)
-- ⚡ **Latencia mínima** (32KB probe, 0.1s análisis)
-- 🖥️ **Escalabilidad automática** para cualquier número de cámaras
-- 🎛️ **Control por teclado** y configuración en tiempo real
+- ✨ **Optimized RTSP streaming** with FFmpeg pipeline
+- 🔄 **Persistent camera rotation** (0°, 90°, 180°, 270°)
+- ⚡ **Minimal latency** (32KB probe, 0.1s analysis)
+- 🖥️ **Automatic scalability** for any number of cameras
+- 🎛️ **Keyboard control** and real-time configuration
 
-**Características destacadas:**
-- Pipeline optimizado con `tcp://` y buffering mínimo
-- Aceleración por hardware cuando está disponible
-- Anti-flickering automático
-- Switching de calidad de stream dinámico
+**Key features:**
+- Optimized pipeline with `tcp://` and minimal buffering
+- Hardware acceleration when available
+- Automatic anti-flickering
+- Dynamic stream quality switching
 
-### 🏆 Sistema RoboCup (`robocup/`)
+### 🏆 RoboCup System (`robocup/`)
 
-**Implementaciones para competencias de robótica**
+**Implementations for robotics competitions**
 
-- 🧠 **Detección de objetos** con YOLO v8 y cámara OAK-D
-- 📱 **Lectura de códigos QR** con resolución de URLs
-- 🎯 **Tracking de movimiento** y detección de colores
-- 🌐 **Sistema cliente-servidor** para transmisión de video
-- ⚡ **Procesamiento en tiempo real** con threading optimizado
+- 🧠 **Object detection** with YOLO v8 and OAK-D camera
+- 📱 **QR code reading** with URL resolution
+- 🎯 **Motion tracking** and color detection
+- 🌐 **Client-server system** for video transmission
+- ⚡ **Real-time processing** with optimized threading
 
-**Sistemas incluidos:**
-- `cam_oak.py`: Sistema principal con cámara OAK-D
-- `server.py`: Servidor de video con múltiples cámaras
-- `detecciones.py`: Cliente para recepción de detecciones
-- `motion.py`: Tracking de objetos por color
-- `hazmat.py`: Detección de materiales peligrosos
+**Included systems:**
+- `cam_oak.py`: Main system with OAK-D camera
+- `server.py`: Video server with multiple cameras
+- `detecciones.py`: Client for detection reception
+- `motion.py`: Color-based object tracking
+- `hazmat.py`: Hazardous materials detection
 
-### 🤖 Control de Robots (`robocup_ws/`)
+### 🤖 Robot Control (`robocup_ws/`)
 
-**Sistema ROS completo para control de robots con motores VESC**
+**Complete ROS system for robot control with VESC motors**
 
-- 🕹️ **Control por joystick** con múltiples modos de operación
-- ⚙️ **10 motores VESC** configurables individualmente
-- 🦾 **Brazo robótico** con 6 grados de libertad
-- 📊 **Telemetría en tiempo real** con GUI
-- 🔄 **Modo simulación** completo sin hardware
-- 💾 **Configuración persistente** en JSON
+- 🕹️ **Joystick control** with multiple operation modes
+- ⚙️ **10 VESC motors** individually configurable
+- 🦾 **Robotic arm** with 6 degrees of freedom
+- 📊 **Real-time telemetry** with GUI
+- 🔄 **Complete simulation mode** without hardware
+- 💾 **Persistent configuration** in JSON
 
-**Características del sistema:**
-- Control de tracks con inversión de motores
-- Flippers delantero y trasero
-- Brazo articulado (Cadera, Hombro, Codo, Roll, Pitch, Grip)
-- Límites RPM individuales por motor
-- Monitoreo de estado de conexión
-- Detección de fallas y recuperación automática
+**System features:**
+- Track control with motor inversion
+- Front and rear flippers
+- Articulated arm (Hip, Shoulder, Elbow, Roll, Pitch, Grip)
+- Individual RPM limits per motor
+- Connection status monitoring
+- Fault detection and automatic recovery
 
-### 🗺️ Navegación SLAM (`ros2_ws/`)
+### 🗺️ SLAM Navigation (`ros2_ws/`)
 
-**Sistema de navegación autónoma con ROS2**
+**Autonomous navigation system with ROS2**
 
-- 🗺️ **SLAM Toolbox** para mapeo y localización
-- 📡 **Integración LIDAR** con transformadas automáticas
-- 👀 **Visualización RViz** con configuración optimizada
-- ⚡ **Scripts de configuración** automática
-- 🔧 **Herramientas de diagnóstico** y optimización
+- 🗺️ **SLAM Toolbox** for mapping and localization
+- 📡 **LIDAR integration** with automatic transforms
+- 👀 **RViz visualization** with optimized configuration
+- ⚡ **Automatic configuration scripts**
+- 🔧 **Diagnostic and optimization tools**
 
-**Componentes incluidos:**
-- Configuración automática de SLAM
-- Scripts de optimización de velocidad
-- Herramientas de visualización 3D
-- Sistema de transformadas completo
+**Included components:**
+- Automatic SLAM configuration
+- Speed optimization scripts
+- 3D visualization tools
+- Complete transform system
 
-## 🚀 Instalación y Configuración
+## 🚀 Installation and Setup
 
-### Prerrequisitos
+### Prerequisites
 
 ```bash
-# Sistemas operativos compatibles
+# Compatible operating systems
 Ubuntu 20.04 LTS (ROS Noetic) / Ubuntu 22.04 LTS (ROS2 Humble)
 
-# Dependencias principales
+# Main dependencies
 sudo apt update
 sudo apt install python3-pip git cmake build-essential
 ```
 
-### Instalación de ROS/ROS2
+### ROS/ROS2 Installation
 
 ```bash
-# Para ROS Noetic (Ubuntu 20.04)
+# For ROS Noetic (Ubuntu 20.04)
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
 sudo apt update
 sudo apt install ros-noetic-desktop-full
 
-# Para ROS2 Humble (Ubuntu 22.04)
+# For ROS2 Humble (Ubuntu 22.04)
 sudo apt install software-properties-common
 sudo add-apt-repository universe
 sudo apt update && sudo apt install curl gnupg lsb-release
@@ -130,122 +130,122 @@ sudo apt update
 sudo apt install ros-humble-desktop
 ```
 
-### Configuración del Workspace
+### Workspace Setup
 
 ```bash
-# Clonar el repositorio
+# Clone the repository
 git clone https://github.com/UPRobotics/RRL-2025.git
 cd RRL-2025
 
-# Configurar workspace ROS (robocup_ws)
+# Setup ROS workspace (robocup_ws)
 cd robocup_ws
 source /opt/ros/noetic/setup.bash
 catkin_make
 source devel/setup.bash
 
-# Configurar workspace ROS2 (ros2_ws)
+# Setup ROS2 workspace (ros2_ws)
 cd ../ros2_ws
 source /opt/ros/humble/setup.bash
 colcon build
 source install/setup.bash
 ```
 
-### Instalación de Dependencias Python
+### Python Dependencies Installation
 
 ```bash
-# Sistema de cámaras
+# Camera system
 cd camaras
 pip install -r requirements.txt
 
-# Sistema RoboCup
+# RoboCup system
 cd ../robocup
 pip install -r requirements.txt
 ```
 
-## 🎮 Uso
+## 🎮 Usage
 
-### Sistema de Cámaras
+### Camera System
 
 ```bash
 cd camaras
 
-# Configurar cámaras en config.ini
-# Ejecutar viewer robusto
+# Configure cameras in config.ini
+# Run robust viewer
 python3 main_robust.py
 
-# Controles de teclado:
-# R: Rotar cámara seleccionada
-# F: Pantalla completa
+# Keyboard controls:
+# R: Rotate selected camera
+# F: Fullscreen
 # G: Toggle grid
-# Q: Salir
+# Q: Exit
 ```
 
-### Control de Robot
+### Robot Control
 
 ```bash
 cd robocup_ws
 source devel/setup.bash
 
-# Modo hardware (con robot físico)
+# Hardware mode (with physical robot)
 roslaunch robot robot.launch
 
-# Modo simulación (sin hardware)
+# Simulation mode (no hardware required)
 roslaunch telemetry_display simulation_mode.launch
 
-# Control por joystick:
-# Stick izquierdo: Movimiento de tracks
-# Stick derecho: Control de flipper
-# Botones: Cambio entre flippers
+# Joystick controls:
+# Left stick: Track movement
+# Right stick: Flipper control
+# Buttons: Switch between flippers
 ```
 
-### Sistema SLAM
+### SLAM System
 
 ```bash
 cd ros2_ws
 source install/setup.bash
 
-# Configuración automática completa
+# Complete automatic configuration
 ./lsc_slam_complete.sh
 
-# Visualización
+# Visualization
 rviz2 -d src/testing/rviz/slam_config.rviz
 
-# Scripts de optimización
+# Optimization scripts
 ./optimize_slam_speed.sh
 ```
 
-### Sistema RoboCup
+### RoboCup System
 
 ```bash
 cd robocup
 
-# Servidor de cámara OAK-D (en robot)
+# OAK-D camera server (on robot)
 python3 cam_oak.py
 
-# Cliente de detecciones (en estación base)
+# Detection client (on base station)
 python3 detecciones.py
 
-# Tracking de movimiento
+# Motion tracking
 python3 motion.py
 ```
 
-## 🔧 Configuración
+## 🔧 Configuration
 
-### Configuración de Cámaras (`camaras/config.ini`)
+### Camera Configuration (`camaras/config.ini`)
 
 ```ini
 [cameras]
 camera_1_url = rtsp://192.168.1.100:554/stream
-camera_1_name = Cámara Principal
+camera_1_name = Main Camera
 camera_2_url = rtsp://192.168.1.101:554/stream
-camera_2_name = Cámara Secundaria
+camera_2_name = Secondary Camera
 
 [display]
 fullscreen = false
 grid_enabled = true
 ```
 
-### Configuración de Robot (`robocup_ws/src/robot/config.json`)
+### Robot Configuration (`robocup_ws/src/robot/config.json`)
 
 ```json
 {
@@ -263,105 +263,105 @@ grid_enabled = true
 }
 ```
 
-## 📊 Monitoreo y Diagnóstico
+## 📊 Monitoring and Diagnostics
 
-### Telemetría del Robot
+### Robot Telemetry
 
 ```bash
-# Ver estado de todos los motores
+# View status of all motors
 rostopic echo /vesc_data
 
-# Monitorear targets de motores
+# Monitor motor targets
 rostopic echo /motor_targets
 
-# Estado de conexión
+# Connection status
 rostopic echo /motor_connection_status
 ```
 
-### Diagnóstico SLAM
+### SLAM Diagnostics
 
 ```bash
-# Verificar tópicos SLAM
+# Verify SLAM topics
 ros2 topic list | grep -E "(map|scan|tf)"
 
-# Estado del SLAM Toolbox
+# SLAM Toolbox status
 ros2 service call /slam_toolbox/get_state lifecycle_msgs/srv/GetState
 
-# Frecuencia de datos
+# Data frequency
 ros2 topic hz /scan
 ros2 topic hz /map
 ```
 
-## 🤝 Contribución
+## 🤝 Contributing
 
-1. Fork el repositorio
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-## 📝 Documentación Adicional
+## 📝 Additional Documentation
 
-### Documentación Detallada por Componente
+### Detailed Documentation by Component
 
-- **Cámaras**: [`camaras/docs/`](camaras/docs/) - Guías técnicas detalladas
-- **SLAM**: [`ros2_ws/README_SLAM_Scripts.md`](ros2_ws/README_SLAM_Scripts.md) - Configuración SLAM
-- **Simulación**: [`robocup_ws/SIMULATION_README.md`](robocup_ws/SIMULATION_README.md) - Sistema de simulación
-- **Dependencias**: [`robocup_ws/DEPENDENCIES_SUMMARY.md`](robocup_ws/DEPENDENCIES_SUMMARY.md) - Resumen de paquetes
+- **Cameras**: [`camaras/docs/`](camaras/docs/) - Detailed technical guides
+- **SLAM**: [`ros2_ws/README_SLAM_Scripts.md`](ros2_ws/README_SLAM_Scripts.md) - SLAM configuration
+- **Simulation**: [`robocup_ws/SIMULATION_README.md`](robocup_ws/SIMULATION_README.md) - Simulation system
+- **Dependencies**: [`robocup_ws/DEPENDENCIES_SUMMARY.md`](robocup_ws/DEPENDENCIES_SUMMARY.md) - Package summary
 
-### Archivos de Configuración
+### Configuration Files
 
-- [`camaras/config.ini`](camaras/config.ini) - Configuración de cámaras
-- [`camaras/camera_rotations.json`](camaras/camera_rotations.json) - Rotaciones persistentes
-- [`robocup_ws/src/robot/config.json`](robocup_ws/src/robot/config.json) - Configuración de robot
+- [`camaras/config.ini`](camaras/config.ini) - Camera configuration
+- [`camaras/camera_rotations.json`](camaras/camera_rotations.json) - Persistent rotations
+- [`robocup_ws/src/robot/config.json`](robocup_ws/src/robot/config.json) - Robot configuration
 
-## ⚠️ Solución de Problemas
+## ⚠️ Troubleshooting
 
-### Problemas Comunes
+### Common Issues
 
-**Error de conexión con cámaras RTSP:**
+**RTSP camera connection error:**
 ```bash
-# Verificar conectividad
-ping [IP_CAMARA]
-# Probar stream manualmente
-ffplay rtsp://[IP_CAMARA]:554/stream
+# Check connectivity
+ping [CAMERA_IP]
+# Test stream manually
+ffplay rtsp://[CAMERA_IP]:554/stream
 ```
 
-**Motores VESC no responden:**
+**VESC motors not responding:**
 ```bash
-# Verificar puertos serie
+# Check serial ports
 ls /dev/ttyACM*
-# Reiniciar motores
+# Restart motors
 rostopic pub /restart_motors std_msgs/String "data: 'restart'"
 ```
 
-**SLAM no inicializa:**
+**SLAM not initializing:**
 ```bash
-# Usar script de configuración
+# Use configuration script
 ./configure_slam_simple.sh
-# Verificar transformadas
+# Check transforms
 ros2 run tf2_tools view_frames
 ```
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está licenciado bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🏢 Organización
+## 🏢 Organization
 
-**Universidad de Puerto Rico - Laboratorio de Investigación en Robótica**
+**University of Puerto Rico - Robotics Research Laboratory**
 
-- **Repositorio**: [UPRobotics/RRL-2025](https://github.com/UPRobotics/RRL-2025)
-- **Rama principal**: `main`
-- **Año**: 2025
+- **Repository**: [UPRobotics/RRL-2025](https://github.com/UPRobotics/RRL-2025)
+- **Main branch**: `main`
+- **Year**: 2025
 
-## 🙏 Agradecimientos
+## 🙏 Acknowledgments
 
-- Equipo de desarrollo del Laboratorio de Investigación en Robótica
-- Comunidad ROS/ROS2
-- Contribuidores del proyecto OpenCV y YOLO
-- Desarrolladores de SLAM Toolbox
+- Robotics Research Laboratory development team
+- ROS/ROS2 community
+- OpenCV and YOLO project contributors
+- SLAM Toolbox developers
 
 ---
 
-*Desarrollado con ❤️ por el equipo de UPRobotics*
+*Developed with ❤️ by the UPRobotics team*
