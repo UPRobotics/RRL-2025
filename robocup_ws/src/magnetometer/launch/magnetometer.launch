@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Parámetros del puerto serial -->
+  <arg name="port" default="/dev/ttyACM0" />
+  <arg name="baudrate" default="115200" />
+  
+  <!-- Nodo del magnetómetro -->
+  <node name="magnetometer_node" pkg="magnetometer" type="magnetometer_node.py" output="screen">
+    <param name="port" value="$(arg port)" />
+    <param name="baudrate" value="$(arg baudrate)" />
+  </node>
+  
+</launch>

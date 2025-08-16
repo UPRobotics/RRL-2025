@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Configuration GUI for remote robot setup -->
+  
+  <!-- Launch the configuration GUI -->
+  <node name="configuration_gui" pkg="configuration" type="configuration_gui.py" output="screen">
+    <param name="robot_namespace" value=""/>
+  </node>
+  
+</launch>

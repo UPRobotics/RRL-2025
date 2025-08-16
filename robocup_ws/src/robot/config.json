@@ -1,0 +1,90 @@
+{
+  "global_settings": {
+    "mobility_max_rpm": 8000.0,
+    "flipper_max_rpm": 5000.0,
+    "control_mode": 0,
+    "selected_flipper": 0
+  },
+  "motors": [
+    {
+      "name": "Flipper Trasero",
+      "serial_port": "/dev/ttyACM5",
+      "inverted": false,
+      "control_mode": 0,
+      "rpm_limit": 5000.0,
+      "duty_cycle_limit": 1.0
+    },
+    {
+      "name": "Track Izquierdo",
+      "serial_port": "/dev/ttyACM3",
+      "inverted": false,
+      "control_mode": 0,
+      "rpm_limit": 5000.0,
+      "duty_cycle_limit": 1.0
+    },
+    {
+      "name": "Track Derecho",
+      "serial_port": "/dev/ttyACM7",
+      "inverted": true,
+      "control_mode": 0,
+      "rpm_limit": 5000.0,
+      "duty_cycle_limit": 1.0
+    },
+    {
+      "name": "Flipper Delantero",
+      "serial_port": "/dev/ttyACM2",
+      "inverted": false,
+      "control_mode": 0,
+      "rpm_limit": 5000.0,
+      "duty_cycle_limit": 1.0
+    },
+    {
+      "name": "Cadera",
+      "serial_port": "/dev/ttyACM4",
+      "inverted": false,
+      "control_mode": 0,
+      "rpm_limit": 3000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    },
+    {
+      "name": "Hombro",
+      "serial_port": "/dev/ttyACM1",
+      "inverted": false,
+      "control_mode": 1,
+      "rpm_limit": 3000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    },
+    {
+      "name": "Codo",
+      "serial_port": "/dev/ttyACM0",
+      "inverted": false,
+      "control_mode": 1,
+      "rpm_limit": 3000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    },
+    {
+      "name": "Roll",
+      "serial_port": "/dev/ttyACM92",
+      "inverted": false,
+      "control_mode": 0,
+      "rpm_limit": 2000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    },
+    {
+      "name": "Pitch",
+      "serial_port": "/dev/ttyACM6",
+      "inverted": false,
+      "control_mode": 1,
+      "rpm_limit": 1000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    },
+    {
+      "name": "Grip",
+      "serial_port": "/dev/ttyACM99",
+      "inverted": false,
+      "control_mode": 1,
+      "rpm_limit": 1000.0,
+      "duty_cycle_limit": 0.10000000149011612
+    }
+  ]
+}

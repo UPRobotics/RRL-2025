@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Launch the thermal camera sensor node -->
+    <node name="thermal_sensor" pkg="thermal_camera" type="thermal_camera.py" output="screen">
+        <param name="serial_port" value="/dev/ttyUSB0" />
+    </node>
+    
+    <!-- Launch the thermal display GUI -->
+    <node name="thermal_display" pkg="thermal_camera" type="thermal_display.py" output="screen" />
+</launch>

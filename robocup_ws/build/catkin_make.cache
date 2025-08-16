@@ -1,0 +1,2 @@
+configuration:controller:magnetometer:robot:robotica_msgs:telemetry_display:thermal_camera
+-DCATKIN_DEVEL_PREFIX=/home/robotica/robocup_ws/devel -DCMAKE_INSTALL_PREFIX=/home/robotica/robocup_ws/install -G Unix Makefiles

@@ -1,0 +1,103 @@
+# Install script for directory: /home/robotica/robocup_ws/src/robotica_msgs
+
+# Set the install prefix
+if(NOT DEFINED CMAKE_INSTALL_PREFIX)
+  set(CMAKE_INSTALL_PREFIX "/home/robotica/robocup_ws/install")
+endif()
+string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
+
+# Set the install configuration name.
+if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
+  if(BUILD_TYPE)
+    string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
+           CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
+  else()
+    set(CMAKE_INSTALL_CONFIG_NAME "")
+  endif()
+  message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
+endif()
+
+# Set the component getting installed.
+if(NOT CMAKE_INSTALL_COMPONENT)
+  if(COMPONENT)
+    message(STATUS "Install component: \"${COMPONENT}\"")
+    set(CMAKE_INSTALL_COMPONENT "${COMPONENT}")
+  else()
+    set(CMAKE_INSTALL_COMPONENT)
+  endif()
+endif()
+
+# Install shared libraries without execute permission?
+if(NOT DEFINED CMAKE_INSTALL_SO_NO_EXE)
+  set(CMAKE_INSTALL_SO_NO_EXE "1")
+endif()
+
+# Is this installation the result of a crosscompile?
+if(NOT DEFINED CMAKE_CROSSCOMPILING)
+  set(CMAKE_CROSSCOMPILING "FALSE")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robotica_msgs/msg" TYPE FILE FILES
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/ControlState.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/Data.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/IndividualMotorLimits.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/IndividualMotorTest.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/MotorConnectionStatus.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/MotorControlModes.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/MotorInversion.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/MotorNames.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/MotorTargets.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/RPMLimits.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/RPMTarget.msg"
+    "/home/robotica/robocup_ws/src/robotica_msgs/msg/RobotStatus.msg"
+    )
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robotica_msgs/cmake" TYPE FILE FILES "/home/robotica/robocup_ws/build/robotica_msgs/catkin_generated/installspace/robotica_msgs-msg-paths.cmake")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/robotica/robocup_ws/devel/include/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/roseus/ros" TYPE DIRECTORY FILES "/home/robotica/robocup_ws/devel/share/roseus/ros/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/common-lisp/ros" TYPE DIRECTORY FILES "/home/robotica/robocup_ws/devel/share/common-lisp/ros/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/gennodejs/ros" TYPE DIRECTORY FILES "/home/robotica/robocup_ws/devel/share/gennodejs/ros/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  execute_process(COMMAND "/usr/bin/python3" -m compileall "/home/robotica/robocup_ws/devel/lib/python3/dist-packages/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/python3/dist-packages" TYPE DIRECTORY FILES "/home/robotica/robocup_ws/devel/lib/python3/dist-packages/robotica_msgs")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/robotica/robocup_ws/build/robotica_msgs/catkin_generated/installspace/robotica_msgs.pc")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robotica_msgs/cmake" TYPE FILE FILES "/home/robotica/robocup_ws/build/robotica_msgs/catkin_generated/installspace/robotica_msgs-msg-extras.cmake")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robotica_msgs/cmake" TYPE FILE FILES
+    "/home/robotica/robocup_ws/build/robotica_msgs/catkin_generated/installspace/robotica_msgsConfig.cmake"
+    "/home/robotica/robocup_ws/build/robotica_msgs/catkin_generated/installspace/robotica_msgsConfig-version.cmake"
+    )
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/robotica_msgs" TYPE FILE FILES "/home/robotica/robocup_ws/src/robotica_msgs/package.xml")
+endif()
+

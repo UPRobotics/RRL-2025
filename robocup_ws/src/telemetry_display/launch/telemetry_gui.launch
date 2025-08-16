@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Launch the GUI-based telemetry display -->
+  <node name="telemetry_gui" pkg="telemetry_display" type="telemetry_gui.py" output="screen">
+    <remap from="sensor_data" to="sensor_data"/>
+  </node>
+</launch>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Robot CON BRAZO y magnetómetro -->
+    <node name="robot_system_with_arm" pkg="robot" type="mainRobotWithArm.py" output="screen">
+        <!-- Puerto del magnetómetro (ajustar según la configuración) -->
+        <param name="magnetometer_port" value="/dev/ttyACM1" />
+        
+        <!-- Modo simulación (cambiar a false para hardware real) -->
+        <param name="simulation_mode" value="false" />
+    </node>
+    
+    <!-- Interfaz para mostrar datos del magnetómetro -->
+    <node name="magnetometer_interface" pkg="robot" type="magnetometer_interface.py" output="screen" />
+    
+</launch>

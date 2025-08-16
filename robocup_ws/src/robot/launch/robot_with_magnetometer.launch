@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Robot con magnetómetro -->
+    <node name="robot_system" pkg="robot" type="mainRobot.py" output="screen">
+        <!-- Puerto del magnetómetro (ajustar según la configuración) -->
+        <param name="magnetometer_port" value="/dev/ttyACM1" />
+        
+        <!-- Modo simulación (cambiar a false para hardware real) -->
+        <param name="simulation_mode" value="false" />
+    </node>
+    
+    <!-- Lector de magnetómetro independiente (opcional) -->
+    <!-- Descomenta esta sección si prefieres ejecutar el magnetómetro como nodo separado -->
+    <!--
+    <node name="magnetometer_reader" pkg="robot" type="magnetometer_reader.py" output="screen">
+        <param name="serial_port" value="/dev/ttyACM1" />
+        <param name="baudrate" value="115200" />
+        <param name="weak_magnet_threshold" value="20.0" />
+        <param name="medium_magnet_threshold" value="50.0" />
+        <param name="strong_magnet_threshold" value="100.0" />
+    </node>
+    -->
+    
+    <!-- Interfaz para mostrar datos del magnetómetro -->
+    <node name="magnetometer_interface" pkg="robot" type="magnetometer_interface.py" output="screen" />
+    
+</launch>

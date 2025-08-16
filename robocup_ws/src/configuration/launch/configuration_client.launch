@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Configuration client for testing communication with robot -->
+  
+  <!-- Launch the configuration client in interactive mode -->
+  <node name="configuration_client" pkg="configuration" type="configuration_client.py" 
+        output="screen" args="--interactive">
+    <param name="robot_namespace" value=""/>
+  </node>
+  
+</launch>

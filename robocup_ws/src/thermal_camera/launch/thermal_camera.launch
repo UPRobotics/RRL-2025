@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Thermal Camera Node -->
+    <node pkg="thermal_camera" type="thermal_camera.py" name="thermal_camera_node" output="screen">
+        <param name="serial_port" value="/dev/ttyUSB0" />
+        <param name="baud_rate" value="115200" />
+        <param name="publish_rate" value="30.0" />
+    </node>
+    
+    <!-- Optional: Launch thermal display node -->
+    <!-- Uncomment the following lines if you want to display thermal data -->
+    <!--
+    <node pkg="thermal_camera" type="thermal_display.py" name="thermal_display_node" output="screen">
+    </node>
+    -->
+</launch>

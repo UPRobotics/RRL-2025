@@ -1,0 +1,8 @@
+prefix=/home/robotica/robocup_ws/devel
+
+Name: telemetry_display
+Description: Description of telemetry_display
+Version: 0.0.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

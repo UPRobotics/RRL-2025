@@ -1,0 +1,8 @@
+prefix=/home/robotica/robocup_ws/devel
+
+Name: magnetometer
+Description: Description of magnetometer
+Version: 1.0.0
+Cflags: -I/home/robotica/robocup_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: rospy std_msgs geometry_msgs message_runtime

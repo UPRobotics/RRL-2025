@@ -1,0 +1,8 @@
+prefix=/home/robotica/robocup_ws/install
+
+Name: thermal_camera
+Description: Description of thermal_camera
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: robotica_msgs rospy std_msgs sensor_msgs
