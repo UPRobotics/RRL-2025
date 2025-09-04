@@ -352,7 +352,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **University of Puerto Rico - Robotics Research Laboratory**
 
 - **Repository**: [UPRobotics/RRL-2025](https://github.com/UPRobotics/RRL-2025)
-- **Main branch**: `main`
+- **Main branch**: `AddingThings`
 - **Year**: 2025
 
 ## 🙏 Acknowledgments

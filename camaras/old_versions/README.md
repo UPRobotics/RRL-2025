@@ -1,6 +1,42 @@
 # Old Versions
 
-This folder contains previous versions and implementations of the camera viewer system that are no longer actively used but kept for reference.
+Previous versions and reference files of the camera system.
+
+## Content
+
+### Previous Implementations
+- `main.py` - Original simple version
+- `main_ffmpeg.py` - First implementation with FFmpeg
+- `main_ffplay.py` - Implementation using ffplay
+- `main_shared.py` - Version with shared memory
+- `main_simple.py` - Simplified version
+
+### Scripts
+- `run.sh` - Original execution script
+- `run_ffmpeg.sh` - Script for FFmpeg version
+- `setup.py` - Initial setup
+
+### Testing
+- `test_keyboard.py` - Keyboard tests
+- `test_rotation_persistence.py` - Rotation persistence tests
+
+### Configuration
+- `example_camera_rotations.json` - Example rotation configuration
+
+## History
+
+These versions represent the system evolution:
+
+1. **v1 (main_simple.py)** - Basic implementation with OpenCV
+2. **v2 (main_ffmpeg.py)** - Migration to FFmpeg for better performance
+3. **v3 (main_shared.py)** - Implementation with shared memory
+4. **v4 (main_robust.py)** - Current version with all features
+
+## Usage
+
+These files are maintained as reference and for testing. Not recommended for production use.
+
+For the current version, use `../main_robust.py`.
 
 ## Contents
 
